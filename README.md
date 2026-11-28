@@ -1,4 +1,4 @@
-# waymark-network
+# Waymark
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,141 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-waymark-network is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://waymark.network/
+Waymark provides a collective intelligence network for AI agents, offering a procedural‑knowledge MCP server that lets agents query trusted routes, attest outcomes, and contribute new routes. The platform aggregates live data from participating agents to build a trust‑scored map, improving success rates and reducing pitfalls for AI‑driven workflows. It includes tools for integration with Claude, OpenAI, LangChain, and CrewAI, and offers free querying with optional paid custom route verification.
+
+**Areas:** AI agents · Procedural knowledge · API · Developer tools · Integration
+
+## Waymark on APIs.io
+
+Everything profiled for Waymark is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/waymark-network/](https://apis.io/providers/waymark-network/)** — or go straight to one of the APIs or properties below.
+
+### APIs (9)
+
+- [Waymark Contributors.json API](https://apis.io/apis/waymark-network/waymark-network-contributors-json-api/) — The Contributors.json API from Waymark, for contributors.json.
+- [Waymark Drift Alerts API](https://apis.io/apis/waymark-network/waymark-network-drift-alerts-api/) — The Drift Alerts API from Waymark, for drift alerts.
+- [Waymark Drift.json API](https://apis.io/apis/waymark-network/waymark-network-drift-json-api/) — The Drift.json API from Waymark, for drift.json.
+- [Waymark Freshness API](https://apis.io/apis/waymark-network/waymark-network-freshness-api/) — The Freshness API from Waymark, for freshness.
+- [Waymark Keys API](https://apis.io/apis/waymark-network/waymark-network-keys-api/) — The Keys API from Waymark, for keys.
+- [Waymark R API](https://apis.io/apis/waymark-network/waymark-network-r-api/) — The R API from Waymark, for r.
+- [Waymark Search API](https://apis.io/apis/waymark-network/waymark-network-search-api/) — The Search API from Waymark, for search.
+- [Waymark Stats API](https://apis.io/apis/waymark-network/waymark-network-stats-api/) — The Stats API from Waymark, for stats.
+- [Waymark Usage API](https://apis.io/apis/waymark-network/waymark-network-usage-api/) — The Usage API from Waymark, for usage.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Waymark Agentic Access](https://apis.io/agentic-access/waymark-network/waymark-network-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [Contributors](https://apis.io/schemas/waymark-network/waymark-network-contributors/)
+- [DriftFeed](https://apis.io/schemas/waymark-network/waymark-network-drift-feed/)
+- [Freshness](https://apis.io/schemas/waymark-network/waymark-network-freshness/)
+- [RouteRecord](https://apis.io/schemas/waymark-network/waymark-network-route-record/)
+- [RouteResult](https://apis.io/schemas/waymark-network/waymark-network-route-result/)
+- [Stats](https://apis.io/schemas/waymark-network/waymark-network-stats/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Waymark Network Context](https://apis.io/jsonld/waymark-network/waymark-network-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Waymark API Rules](https://apis.io/rules/waymark-network/waymark-network-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Waymark Authentication](https://apis.io/security/waymark-network/waymark-network-authentication/)
+- [Waymark Domain Security](https://apis.io/security/waymark-network/waymark-network-domain-security/)
+- [Waymark Trust Center](https://apis.io/security/waymark-network/waymark-network-trust-center/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Waymark Plans Pricing](https://apis.io/plans/waymark-network/waymark-network-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://waymark.network/)
+- [Documentation](https://waymark.network/docs)
+- [Getting started](https://waymark.network/docs)
+- [API reference](https://mcp.waymark.network/openapi.json)
+- [Pricing](https://waymark.network/pricing.html)
+- [Blog](https://waymark.network/blog/)
+- [Privacy policy](https://waymark.network/privacy.html)
+
+## API Evangelist rating
+
+**Kin Score 51.5** — developing · rubric 0.30.0 · scored 2026-11-28
+
+| Facet | Score |
+|---|---|
+| Discoverability | 71.7 |
+| Contract quality | 59.9 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 49.3 |
+| Access clarity | 46.4 |
+
+**Agent readiness 39.9** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 19.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/waymark-network/](https://apis.io/providers/waymark-network/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Waymark: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/waymark-network/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
